@@ -1,6 +1,8 @@
 # claude-code-upgrader
 
-> 跨平台 Claude Code 升级助手 · 智能识别安装方式 · 自动适配代理 · Cross-platform Claude Code upgrader with smart install detection and proxy auto-config
+> 跨平台 Claude Code 升级助手 · 智能识别安装方式 · 自动适配代理
+
+> Cross-platform Claude Code upgrader with smart install detection and proxy auto-config
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Platform](https://img.shields.io/badge/platform-macOS%20%7C%20Linux%20%7C%20Windows-blue.svg)]()
